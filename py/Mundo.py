@@ -9,4 +9,4 @@ if os.path.exists(archivo):
 else:
     print(f"El archivo {archivo} no existe.")
 
-
+#programa para borrar archivos desde python
